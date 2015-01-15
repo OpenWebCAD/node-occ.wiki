@@ -5,7 +5,7 @@ compile on windows:
 
 * download and install CMAKE  http://www.cmake.org/download/
 
-
+````
     cd c:\
     git clone https://github.com/tpaviot/oce.git
     cd oce
@@ -18,6 +18,6 @@ compile on windows:
     
     set VisualStudioVersion=11.0
     msbuild INSTALL.vcxproj /p:Configuration=Release
-     
+````     
     
    
