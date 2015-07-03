@@ -28,7 +28,7 @@ msbuild INSTALL.vcxproj /p:Configuration=Release
     
 ### compile node-occ
 
-* In the VisualStudio 32bis CMD box, execute the following script
+* In the VisualStudio 32bits CMD box, execute the following script
 
 ```
 mkdir c:\projects
