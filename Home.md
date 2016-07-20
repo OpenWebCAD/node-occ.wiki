@@ -5,7 +5,7 @@ Welcome to the node-occ wiki!
 
 #### pre-requistes:
 
-* make sure you have at least Microsoft Visual Studio 2012 or Visual Studio Express installed.
+* make sure you have at least Microsoft Visual Studio 2015 or Visual Studio Express installed.
 * download and install CMAKE  http://www.cmake.org/download/
 (the tutorial assumes that cmake is installed in c:\tools\cmake)
 * install node-js 32 bits version 0.12 from [www.nodejs.org](http://nodejs.org/dist/v0.12.0/node-v0.12.0-x86.msi)
@@ -15,15 +15,18 @@ Welcome to the node-occ wiki!
 ````
 cd c:\
 git clone https://github.com/tpaviot/oce.git
-git submodule update --init --recursive
+cd oce
+git checkout OCE-0.17.2
+cd ..
+# git submodule update --init --recursive
 mkdir oce_build
 cd    oce_build
-c:\tools\cmake\bin\cmake  -D OCE_INSTALL_PREFIX:STRING='C:/OCE-13' -D OCE_DRAW:BOOLEAN=FALSE -D OCE_OCAF:BOOLEAN=FALSE -D  OCE_VISUALISATION:BOOLEAN=FALSE -D OCE_DISABLE_X11:BOOLEAN=TRUE -D OCE_USE_PCH:BOOLEAN=TRUE  ../oce
-msbuild oce.sln
-msbuild oce.sln /p:Configuration=Release
+c:\tools\cmake\bin\cmake  -D OCE_INSTALL_PREFIX:STRING='C:/OCE-0.17.2' -D OCE_DRAW:BOOLEAN=FALSE -D OCE_OCAF:BOOLEAN=FALSE -D  OCE_VISUALISATION:BOOLEAN=FALSE -D OCE_DISABLE_X11:BOOLEAN=TRUE -D OCE_USE_PCH:BOOLEAN=TRUE  ../oce
+msbuild oce.sln /m
+msbuild oce.sln /p:Configuration=Release /m
     
-set VisualStudioVersion=11.0
-msbuild INSTALL.vcxproj /p:Configuration=Release
+set VisualStudioVersion=14.0
+msbuild INSTALL.vcxproj /p:Configuration=Release /m
 ````     
     
 ### compile node-occ
@@ -35,9 +38,9 @@ mkdir c:\projects
 cd c:\projects
 git clone https://github.com/erossignon/node-occ
 cd node-occ  
-SET CL=/Ic:\OCE-0.17\include\oce
-SET LINK=/LIBPATH:c:\OCE-0.17\Win32\lib
-PATH c:\OCE-0.17\Win32\bin;%PATH%
+SET CL=/Ic:\OCE-0.17.2\include\oce
+SET LINK=/LIBPATH:c:\OCE-0.17.2\Win32\lib
+PATH c:\OCE-0.17.2\Win32\bin;%PATH%
 npm install 
 ```
 
