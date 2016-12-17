@@ -1,4 +1,6 @@
-on ubuntu
+Here the steps to build on Ubuntu:
+
+## Requirements ##
 
 # installing nodejs and gyp utility to build extensions
 sudo apt-get install nodejs npm
