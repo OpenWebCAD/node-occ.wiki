@@ -1,7 +1,6 @@
-``Welcome to the node-occ wiki!
+Welcome to the node-occ wiki!
 
-
-## How to build it##
+## How to build node-occ##
 Please select your favorite OS:
 
 <style type="text/css">
@@ -23,11 +22,6 @@ Please select your favorite OS:
     <td class="tg-fefd"><a href="https://github.com/erossignon/node-occ/wiki/Build-on-Ubuntu">Ubuntu</a></td>
   </tr>
 </table>
-
-
-
-
-<!-- Apple Filled icon by Icons8 -->
 
 
 ### compiling occ on windows: 
