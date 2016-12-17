@@ -5,8 +5,9 @@ Here the steps to build on Windows:
 - Install Cmake: [www.cmake.org](https://cmake.org/files/v3.7/cmake-3.7.1-win64-x64.msi)
 **(the tutorial assumes that cmake is installed in c:\tools\cmake)**
 - Install NodeJS 32 bits (version 0.12) from [www.nodejs.org](http://nodejs.org/dist/v0.12.0/node-v0.12.0-x86.msi)
-* start a CMD dos box with VisualStudio 32 bits environment set
-* In the VisualStudio 32bis CMD box, execute the following script, to fetch, compile and install OpenCascade Libraries
+
+## Clone the repository and build OCE ##
+Start a CMD dos box with VisualStudio 32 bits environment set. [details](https://msdn.microsoft.com/en-us/library/ms229859(v=vs.110).aspx)
 
 ````
 cd c:\
@@ -25,9 +26,8 @@ set VisualStudioVersion=14.0
 msbuild INSTALL.vcxproj /p:Configuration=Release /m
 ````     
     
-### compile node-occ
-
-* In the VisualStudio 32bits CMD box, execute the following script
+## Compile node-occ ##
+In the VisualStudio 32bits CMD box, execute the following script:
 
 ```
 mkdir c:\projects
@@ -40,19 +40,21 @@ PATH c:\OCE-0.17.2\Win32\bin;%PATH%
 npm install 
 ```
 
-* verify that node-occ is up and running by launching the tests
+## Execute the sample ##
+- `cd c:\projects\node-occ\sample`
+- `npm install`
+- `node app.js`
+
+* visit http://localhost:3000 with Chrome or Firefox
+
+---
+## Tests ##
+Verify that node-occ is up and running by launching the tests
 
 ```
 npm test 
 ```
 
-* start the Node-occ web console:
 
-```
-cd c:\projects\node-occ\sample
-node app.js
-```
-
-* visit http://localhost:3000 with Chrome or Firefox
 
 
