@@ -32,3 +32,5 @@ Now is a good time to grap a cup of coffee! :)
 - `cd sample`
 - `npm install`
 - `node app.js`
+
+**Visit http://localhost:3000 with Chrome, Firefox or Safari**
