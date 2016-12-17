@@ -1,6 +1,6 @@
 Welcome to the node-occ wiki!
 
-![Mac OS X](http://www.apple.com/euro/osx/h/generic/images/og.jpg?201602040455) width="48"
+<img src="http://www.apple.com/euro/osx/h/generic/images/og.jpg?201602040455" align="left" height="48" width="48" >
 
 ### compiling occ on windows: 
 
