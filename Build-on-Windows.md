@@ -2,7 +2,7 @@ Here the steps to build on Windows:
 
 ## Requirements ##
 - Microsoft Visual Studio 2015 (Any edition is valid, even Community Edition): https://www.visualstudio.com/es/downloads/
-- Install Cmake: http://www.cmake.org/download/
+- Install Cmake: [www.cmake.org](https://cmake.org/files/v3.7/cmake-3.7.1-win64-x64.msi)
 **(the tutorial assumes that cmake is installed in c:\tools\cmake)**
 - Install NodeJS 32 bits (version 0.12) from [www.nodejs.org](http://nodejs.org/dist/v0.12.0/node-v0.12.0-x86.msi)
 * start a CMD dos box with VisualStudio 32 bits environment set
