@@ -3,12 +3,10 @@ Here the steps to build on Ubuntu:
 ## Requirements ##
 
 # installing nodejs and gyp utility to build extensions
-sudo apt-get install nodejs npm
-sudo npm install node-gyp -g
-sudo npm install mocha -g
-
-#installing cmake
-sudo apt-get install cmake cmake-curses-gui g++ build-essential
+- Install NodeJS: `sudo apt-get install nodejs npm`
+- Install Node-gyp: `sudo npm install node-gyp -g`
+- Install Mocha: `sudo npm install mocha -g`
+- Install Cmake: `sudo apt-get install cmake cmake-curses-gui g++ build-essential`
 
 # ------------------------------------
 git clone --recursive https://github.com/erossignon/node-occ.git
