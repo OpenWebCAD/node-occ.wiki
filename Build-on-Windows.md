@@ -1,9 +1,8 @@
-### compiling occ on windows: 
+Here the steps to build on Windows:
 
-#### pre-requistes:
-
-* make sure you have at least Microsoft Visual Studio 2015 or Visual Studio Express installed.
-* download and install CMAKE  http://www.cmake.org/download/
+## Requirements ##
+- Microsoft Visual Studio 2015 (Any edition is valid, even Community): https://www.visualstudio.com/es/downloads/
+- Install Cmake: http://www.cmake.org/download/
 (the tutorial assumes that cmake is installed in c:\tools\cmake)
 * install node-js 32 bits version 0.12 from [www.nodejs.org](http://nodejs.org/dist/v0.12.0/node-v0.12.0-x86.msi)
 * start a CMD dos box with VisualStudio 32 bits environment set
