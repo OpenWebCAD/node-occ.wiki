@@ -11,7 +11,7 @@ Please select your favorite OS:
 </style>
 <table class="tg">
   <tr>
-    <td><img src="https://maxcdn.icons8.com/iOS7/PNG/100/Operating_Systems/mac_os_filled-100.png" title="MacOS" width="96"></th>
+    <td><a href="https://github.com/erossignon/node-occ/wiki/Build-on-Mac"><img src="https://maxcdn.icons8.com/iOS7/PNG/100/Operating_Systems/mac_os_filled-100.png" title="MacOS" width="96"></a></th>
     <td class="tg-fefd"><img src="https://maxcdn.icons8.com/Color/PNG/96/Operating_Systems/windows8_copyrighted-96.png" title="Windows10" width="96"></th>
     <td class="tg-fefd"><img src="https://maxcdn.icons8.com/Color/PNG/96/Operating_Systems/ubuntu-96.png" title="Ubuntu" width="96">
 </th>
