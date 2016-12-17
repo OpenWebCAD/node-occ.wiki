@@ -1,8 +1,11 @@
 Welcome to the node-occ wiki!
 
-<img src="http://www.apple.com/euro/osx/h/generic/images/og.jpg?201602040455" align="left" height="48" width="48" >
-
 <img src="https://maxcdn.icons8.com/Color/PNG/96/Operating_Systems/ubuntu-96.png" title="Ubuntu" width="96">
+
+<img src="https://maxcdn.icons8.com/Color/PNG/96/Operating_Systems/windows8_copyrighted-96.png" title="Windows10" width="96">
+
+<!-- Apple Filled icon by Icons8 -->
+<img src="https://maxcdn.icons8.com/iOS7/PNG/75/Operating_Systems/mac_os_filled-75.png" title="Apple Filled" width="96">
 
 ### compiling occ on windows: 
 
