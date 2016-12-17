@@ -18,7 +18,7 @@ Please select your favorite OS:
 </th>
   </tr>
   <tr>
-    <td class="tg-fefd">[Mac OS X]("https://github.com/erossignon/node-occ/wiki/Build-on-Mac")</td>
+    <td class="tg-fefd"><a href="https://github.com/erossignon/node-occ/wiki/Build-on-Mac">Mac OS</a></td>
     <td class="tg-fefd">Windows</td>
     <td class="tg-fefd">Ubuntu</td>
   </tr>
