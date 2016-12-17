@@ -34,3 +34,11 @@ Now is a good time to grap a cup of coffee! :)
 - `node app.js`
 
 **Visit http://localhost:3000 with Chrome, Firefox or Safari**
+
+---
+## Tests ##
+Verify that node-occ is up and running by launching the tests
+
+```
+npm test 
+```
