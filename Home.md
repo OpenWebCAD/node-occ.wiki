@@ -1,4 +1,4 @@
-Welcome to the node-occ wiki!
+``Welcome to the node-occ wiki!
 
 
 ## How to build it##
@@ -18,7 +18,7 @@ Please select your favorite OS:
 </th>
   </tr>
   <tr>
-    <td class="tg-fefd">[Mac OS X]</td>
+    <td class="tg-fefd">[Mac OS X](Build-on-Mac)</td>
     <td class="tg-fefd">Windows</td>
     <td class="tg-fefd">Ubuntu</td>
   </tr>
