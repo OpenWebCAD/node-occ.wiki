@@ -25,4 +25,8 @@
         * Circle
         * Arc
 * Transformation
-        * Line
+    * Translation
+    * Rotation
+    * Scale
+    * Mirror by Plane
+    * Mirror by Axis
