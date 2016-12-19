@@ -5,12 +5,15 @@
 - **ShapeFactory.makeSphere()** Creates a sphere
 - **ShapeFactory.makePrism()** Creates a Prism
 
+- **ShapeFactory.makeThickSolid()** xx
+- **ShapeFactory.makeDraftAngle()** xx
+- **ShapeFactory.makeFillet()** xx
+- **ShapeFactory.makeChamfer()** xx
 
-
-    Nan::SetMethod(target,"makeThickSolid",ShapeFactory::makeThickSolid);
-    Nan::SetMethod(target,"makeDraftAngle",ShapeFactory::makeDraftAngle);
-    Nan::SetMethod(target,"makeFillet",    ShapeFactory::makeFillet);
-    // target->Set(NanSymbol("makeChamfer")NanNew<FunctionTemplate>(ShapeFactory::makeDraftAngle);
+- **ShapeFactory.fuse()** xx
+- **ShapeFactory.cut()** xx
+- **ShapeFactory.common()** xx
+- **ShapeFactory.compound()** xx
 
  Nan::SetMethod(target,"makePlaneMirror",  Transformation::makePlaneMirror);
 
@@ -29,10 +32,7 @@
     Nan::SetMethod(target,"makeWire",    ShapeFactory::makeWire);
     Nan::SetMethod(target,"makeFace",    ShapeFactory::makeFace);
 
-    Nan::SetMethod(target,"fuse",          ShapeFactory::fuse);
-    Nan::SetMethod(target,"cut",           ShapeFactory::cut);
-    Nan::SetMethod(target,"common",        ShapeFactory::common);
-    Nan::SetMethod(target,"compound",      ShapeFactory::compound);
+
 
     Nan::SetMethod(target,"writeSTL",      writeSTL);
     Nan::SetMethod(target,"writeSTEP",     writeSTEP);
