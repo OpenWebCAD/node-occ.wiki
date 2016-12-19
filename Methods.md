@@ -8,7 +8,14 @@ Creates a box shaped
 - 2 points  p1,p2
 - 1 point + 3 numbers dx,dy,dz //TODO   
 - 1 object with { x: 1,y: 2,z: 3, dw:) //TODO   
-  
+
+###ShapeFactory.makeCylinder()###
+Creates a cylinder shaped 
+
+**Parameters:**
+
+  // variation 1   <R:number> <H:number>
+    // a vertical cylinder of radius R starting a (0,0,0) ending at (0,0,H)
 
     //----------------------------------------------------------
     Nan::SetMethod(target,"makeBox",       ShapeFactory::makeBox);
