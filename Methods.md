@@ -1,7 +1,7 @@
 ###ShapeFactory Module###
 
 ##Creation##
-- **ShapeFactory.makeBox()** Creates a box
+- **[ShapeFactory.makeBox()](https://github.com/erossignon/node-occ/wiki/ShapeFactory-Box)** Creates a box
 - **ShapeFactory.makeCylinder()** Creates a cylinder
 - **ShapeFactory.makeCone()** Creates a cone
 - **ShapeFactory.makeSphere()** Creates a sphere
