@@ -1,4 +1,4 @@
-###ShapeFactory.makeCone()###
+###ShapeFactory.makeCone() WORK IN PROGRESS###
 Creates a cone
 
 **Parameters:**
