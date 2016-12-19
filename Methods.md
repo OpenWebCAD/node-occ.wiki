@@ -3,7 +3,7 @@
 ShapeFactory.makeBox()
 Creates a box shaped 
 
-*Parameters:*
+**Parameters:**
 
     //----------------------------------------------------------
     Nan::SetMethod(target,"makeBox",       ShapeFactory::makeBox);
