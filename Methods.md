@@ -1,4 +1,4 @@
-###ShapeFactory Module###
+#ShapeFactory Module#
 
 ##Creation##
 - **[ShapeFactory.makeBox()](https://github.com/erossignon/node-occ/wiki/ShapeFactory-Box)** Creates a box
