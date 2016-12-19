@@ -1,18 +1,12 @@
-#ShapeFactory Module (Work in progress)#
-
+###ShapeFactory Module###
 - **ShapeFactory.makeBox()** Creates a box
-
-###ShapeFactory.makeCylinder()###
-Creates a cylinder 
-
-###ShapeFactory.makeCone()###
-Creates a cone 
+- **ShapeFactory.makeCylinder()** Creates a cylinder
+- **ShapeFactory.makeCone()** Creates a cone
+- **ShapeFactory.makeSphere()** Creates a sphere
+- **ShapeFactory.makePrism()** Creates a Prism
 
 
-    Nan::SetMethod(target,"makeCone",      ShapeFactory::makeCone);
-    Nan::SetMethod(target,"makeSphere",    ShapeFactory::makeSphere);
-    Nan::SetMethod(target,"makeTorus",     ShapeFactory::makeTorus);
-    Nan::SetMethod(target,"makePrism",     ShapeFactory::makePrism);
+
     Nan::SetMethod(target,"makeThickSolid",ShapeFactory::makeThickSolid);
     Nan::SetMethod(target,"makeDraftAngle",ShapeFactory::makeDraftAngle);
     Nan::SetMethod(target,"makeFillet",    ShapeFactory::makeFillet);
