@@ -12,7 +12,7 @@ Creates a box
 **Examples:**
 ```
 occ.makeBox(10,10,10);
-occ.makeBox((0,0,0),(10,10,10));
-occ.makeBox((0,0,0),10,10,10);
+occ.makeBox([0,0,0],[10,10,10]);
+occ.makeBox([0,0,0],10,10,10);
 occ.makeBox(----);
 ```
