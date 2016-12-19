@@ -11,6 +11,6 @@ Creates a cylinder
 **Examples:**
 ```
 occ.makeCylinder(3,10);
-occ.makeCylinder((0,0,0),3,10);
-occ.makeCylinder((0,0,0),(0,0,10),3);
+occ.makeCylinder([0,0,0],3,10);
+occ.makeCylinder([0,0,0],[0,0,10],3);
 ```
