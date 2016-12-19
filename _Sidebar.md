@@ -31,7 +31,6 @@
         * Scale
         * Mirror by Plane
         * Mirror by Axis
-
 * **Import/Export**
     * Import
         * STEP
