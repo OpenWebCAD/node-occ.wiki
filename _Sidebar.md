@@ -1,3 +1,3 @@
 **Methods**
 * ShapeFactory 
-    * Box
+    * [Box](https://github.com/erossignon/node-occ/wiki/ShapeFactory-Box)
