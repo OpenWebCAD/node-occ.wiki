@@ -20,22 +20,22 @@
         * Wire
         * Face
 * **Wire**
-    * Creation
+    * [Creation](https://github.com/erossignon/node-occ/wiki/Methods#wire-module)
         * Line
         * Circle
         * Arc
 * **Transformation**
-    * Basic
+    * [Basic](https://github.com/erossignon/node-occ/wiki/Methods#transformation-module)
         * Translation
         * Rotation
         * Scale
         * Mirror by Plane
         * Mirror by Axis
 * **Import/Export**
-    * Import
+    * [Import](https://github.com/erossignon/node-occ/wiki/Methods#importexport-module)
         * STEP
         * Brep
-    * Export
+    * [Export](https://github.com/erossignon/node-occ/wiki/Methods#importexport-module)
         * STL
         * STEP
         * Brep
