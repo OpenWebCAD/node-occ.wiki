@@ -24,15 +24,22 @@ occ.makeBox(----);
 Creates a cylinder shaped 
 
 **Parameters:**
-
-  // variation 1   <R:number> <H:number>
-    // a vertical cylinder of radius R starting a (0,0,0) ending at (0,0,H)
-
+- Vertical Cylinder by Radius and Height: r,h
+- Ve
    // variation 2
+      //  <[ <Origin[x,yz]>, <VZn[x,yz]>,<VXn[x,yz]>] <R:number> <H:number>
+// variation 2
       //  <[ <Origin[x,yz]>, <VZn[x,yz]>,<VXn[x,yz]>] <R:number> <H:number>
 
  // variation 3 ( 2 points and a radius  )
 
+![Cylinder](https://s19.postimg.org/awxcngrjn/Cylinder.jpg)
+
+**Examples:**
+```
+occ.makeBox(10,10,10);
+occ.makeBox((0,0,0),(10,10,10));
+```
 
     //----------------------------------------------------------
     Nan::SetMethod(target,"makeBox",       ShapeFactory::makeBox);
