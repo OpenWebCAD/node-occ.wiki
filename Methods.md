@@ -1,4 +1,4 @@
- ##ShapeFactory##
+#ShapeFactory Module (Work in progress)#
 
 ###ShapeFactory.makeBox()###
 Creates a box shaped 
