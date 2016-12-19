@@ -8,5 +8,5 @@ Creates a sphere
 
 **Examples:**
 ```
-occ.makeSphere((0,0,0),10);
+occ.makeSphere([0,0,0],10);
 ```
