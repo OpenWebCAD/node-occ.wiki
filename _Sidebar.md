@@ -6,7 +6,7 @@
         * Cone
         * Sphere
         * Prism
-    * Edition
+    * [Edition](https://github.com/erossignon/node-occ/wiki/Methods#edition)
         * Thick Solid (Shell)
         * Draft Angle
         * Fillet
