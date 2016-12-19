@@ -2,7 +2,7 @@
 
 ##Creation##
 - **[ShapeFactory.makeBox()](https://github.com/erossignon/node-occ/wiki/ShapeFactory-Box)** Creates a box
-- **ShapeFactory.makeCylinder()** Creates a cylinder
+- **[ShapeFactory.makeCylinder()](https://github.com/erossignon/node-occ/wiki/ShapeFactory-Cylinder)** Creates a cylinder
 - **ShapeFactory.makeCone()** Creates a cone
 - **ShapeFactory.makeSphere()** Creates a sphere
 - **ShapeFactory.makePrism()** Creates a Prism
