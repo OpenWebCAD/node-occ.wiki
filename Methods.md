@@ -16,33 +16,25 @@
 - **ShapeFactory.cut()** xx
 - **ShapeFactory.common()** xx
 - **ShapeFactory.compound()** xx
+- **ShapeFactory.makeVertex()** xx
+- **ShapeFactory.makeEdge()** xx
+- **ShapeFactory.makeWire()** xx
+- **ShapeFactory.makeFace()** xx
 
- Nan::SetMethod(target,"makePlaneMirror",  Transformation::makePlaneMirror);
+#Wire Module#
+- **Edge.makeLine()** xx
+- **Edge.makeCircle()** xx
+- **Edge.makeArc3P()** xx
 
- 
+#Transformation Module#
+- **Transformation.makePlaneMirror()** xx
 
-    // edges
-    Nan::SetMethod(target,"makeLine",        Edge::static_createLine);
-    Nan::SetMethod(target,"makeCircle",      Edge::static_createCircle);
-    Nan::SetMethod(target,"makeArc3P",       Edge::static_createArc3P);
+#Import/Export Module#
+- **writeSTL()** xx
+- **writeSTEP()** xx
+- **writeBREP()** xx
+- **readSTEP()** xx
+- **readBREP()** xx
 
-    
-
-
-//xx Nan::SetMethod(target,"makeEdge",    ShapeFactory::makeEdge);
-
-    Nan::SetMethod(target,"makeWire",    ShapeFactory::makeWire);
-    Nan::SetMethod(target,"makeFace",    ShapeFactory::makeFace);
-
-
-
-    Nan::SetMethod(target,"writeSTL",      writeSTL);
-    Nan::SetMethod(target,"writeSTEP",     writeSTEP);
-    Nan::SetMethod(target,"writeBREP",     writeBREP);
-    Nan::SetMethod(target,"readSTEP",      readSTEP);
-    Nan::SetMethod(target,"readBREP",      readBREP);
-   // Vertex
-    Nan::SetMethod(target,"makeVertex",        ShapeFactory::makeVertex);
-
-    //xx Nan::SetMethod(target,"oceVersion",NanNew("0.13"));
-    target->Set(Nan::New("oceVersion").ToLocalChecked(),  Nan::New("0.13").ToLocalChecked());
+#Others#
+- **oceVersion()** OCC version
