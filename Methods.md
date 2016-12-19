@@ -9,7 +9,7 @@ Creates a box shaped
 - 1 point + 3 numbers dx,dy,dz //TODO   
 - 1 object with { x: 1,y: 2,z: 3, dw:) //TODO   
 
----
+-----------
 
 ###ShapeFactory.makeCylinder()###
 Creates a cylinder shaped 
