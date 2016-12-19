@@ -19,19 +19,19 @@
         * Edge
         * Wire
         * Face
-* Wire
+* **Wire**
     * Creation
         * Line
         * Circle
         * Arc
-* Transformation
+* **Transformation**
     * Translation
     * Rotation
     * Scale
     * Mirror by Plane
     * Mirror by Axis
 
-* Import/Export
+* **Import/Export**
     * Import
         * STEP
         * Brep
