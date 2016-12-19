@@ -19,3 +19,7 @@
         * Edge
         * Wire
         * Face
+* Wire
+    * Line
+    * Circle
+    * Arc
