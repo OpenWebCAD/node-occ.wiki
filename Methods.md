@@ -1,15 +1,17 @@
 ###ShapeFactory Module###
+
+##Creation##
 - **ShapeFactory.makeBox()** Creates a box
 - **ShapeFactory.makeCylinder()** Creates a cylinder
 - **ShapeFactory.makeCone()** Creates a cone
 - **ShapeFactory.makeSphere()** Creates a sphere
 - **ShapeFactory.makePrism()** Creates a Prism
 
+##Edition##
 - **ShapeFactory.makeThickSolid()** xx
 - **ShapeFactory.makeDraftAngle()** xx
 - **ShapeFactory.makeFillet()** xx
 - **ShapeFactory.makeChamfer()** xx
-
 - **ShapeFactory.fuse()** xx
 - **ShapeFactory.cut()** xx
 - **ShapeFactory.common()** xx
