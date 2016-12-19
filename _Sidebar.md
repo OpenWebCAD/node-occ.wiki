@@ -13,7 +13,7 @@
         * Chamfer
         * Fuse (Union)
         * Cut (Difference)
-        * Common (Intersection)
+        * Common (Intersect.)
         * Compound (?)
         * Vertex
         * Edge
