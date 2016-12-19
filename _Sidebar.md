@@ -25,11 +25,12 @@
         * Circle
         * Arc
 * **Transformation**
-    * Translation
-    * Rotation
-    * Scale
-    * Mirror by Plane
-    * Mirror by Axis
+    * Basic
+        * Translation
+        * Rotation
+        * Scale
+        * Mirror by Plane
+        * Mirror by Axis
 
 * **Import/Export**
     * Import
