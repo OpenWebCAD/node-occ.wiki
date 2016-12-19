@@ -3,43 +3,12 @@
 ###ShapeFactory.makeBox()###
 Creates a box 
 
-**Parameters:**
-- 3 numbers: dx,dy,dz
-- 2 points:  p1,p2
-- 1 point + 3 numbers: pt,dx,dy,dz //TODO   
-- 1 object with { x: 1,y: 2,z: 3, dw:) //TODO   
-
-![Box](https://s19.postimg.org/fhjj2eb8z/Box.jpg)
-
-**Examples:**
-```
-occ.makeBox(10,10,10);
-occ.makeBox((0,0,0),(10,10,10));
-occ.makeBox((0,0,0),10,10,10);
-occ.makeBox(----);
-```
------------
-
 ###ShapeFactory.makeCylinder()###
 Creates a cylinder 
 
-**Parameters:**
-- Vertical Cylinder by Radius and Height: r, h
-- Vertical Cylinder by Origin point, Radius and Height: pt, r, h 
-- Cylinder by 2 Points and Radius: pt1, pt2, r
+###ShapeFactory.makeCone()###
+Creates a cone 
 
-![Cylinder](https://s19.postimg.org/awxcngrjn/Cylinder.jpg)
-
-**Examples:**
-```
-occ.makeCylinder(3,10);
-occ.makeCylinder((0,0,0),3,10);
-occ.makeCylinder((0,0,0),(0,0,10),3);
-```
------------
-
-###ShapeFactory.makeCylinder()###
-Creates a torus 
 
     Nan::SetMethod(target,"makeCone",      ShapeFactory::makeCone);
     Nan::SetMethod(target,"makeSphere",    ShapeFactory::makeSphere);
