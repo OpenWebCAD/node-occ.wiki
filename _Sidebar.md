@@ -20,6 +20,9 @@
         * Wire
         * Face
 * Wire
-    * Line
-    * Circle
-    * Arc
+    * Creation
+        * Line
+        * Circle
+        * Arc
+* Transformation
+        * Line
