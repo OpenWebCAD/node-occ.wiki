@@ -28,10 +28,10 @@
 
 #Transformation Module#
 - **Transformation.makeTranslation()** xx
+- **Transformation.makeRotation()** xx
+- **Transformation.makeScale()** xx
 - **Transformation.makePlaneMirror()** xx
 - **Transformation.makeAxisMirror()** xx
-- **Transformation.makeScale()** xx
-- **Transformation.makeRotation()** xx
 
 #Import/Export Module#
 - **writeSTL()** xx
