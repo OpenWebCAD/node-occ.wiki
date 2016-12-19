@@ -1,6 +1,6 @@
 #ShapeFactory Module (Work in progress)#
 
-- #ShapeFactory.makeBox()# Creates a box 
+- **ShapeFactory.makeBox()** Creates a box
 
 ###ShapeFactory.makeCylinder()###
 Creates a cylinder 
