@@ -11,9 +11,9 @@
         * Draft Angle
         * Fillet
         * Chamfer
-        * Fuse (Boolean Union)
-        * Cut (Boolean Difference)
-        * Common (Boolean Intersection)
+        * Fuse (Union)
+        * Cut (Difference)
+        * Common (Intersection)
         * Compound (?)
         * Vertex
         * Edge
