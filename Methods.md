@@ -11,6 +11,13 @@ Creates a box shaped
 
 ![Box](https://s19.postimg.org/fhjj2eb8z/Box.jpg)
 
+**Examples:**
+```
+occ.makeBox(10,10,10);
+occ.makeBox((0,0,0),(10,10,10));
+occ.makeBox((0,0,0),10,10,10);
+occ.makeBox(----);
+```
 -----------
 
 ###ShapeFactory.makeCylinder()###
@@ -20,6 +27,12 @@ Creates a cylinder shaped
 
   // variation 1   <R:number> <H:number>
     // a vertical cylinder of radius R starting a (0,0,0) ending at (0,0,H)
+
+   // variation 2
+      //  <[ <Origin[x,yz]>, <VZn[x,yz]>,<VXn[x,yz]>] <R:number> <H:number>
+
+ // variation 3 ( 2 points and a radius  )
+
 
     //----------------------------------------------------------
     Nan::SetMethod(target,"makeBox",       ShapeFactory::makeBox);
