@@ -4,11 +4,10 @@
 Creates a box shaped 
 
 **Parameters:**
-  could be :
-  3 numbers dx,dy,dz
-  2 points  p1,p2
-  1 point + 3 numbers dx,dy,dz //TODO   
-  1 object with { x: 1,y: 2,z: 3, dw:) //TODO   
+- 3 numbers dx,dy,dz
+- 2 points  p1,p2
+- 1 point + 3 numbers dx,dy,dz //TODO   
+- 1 object with { x: 1,y: 2,z: 3, dw:) //TODO   
   
 
     //----------------------------------------------------------
