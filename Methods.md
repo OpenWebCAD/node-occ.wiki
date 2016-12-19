@@ -3,8 +3,8 @@
 ##Creation##
 - **[ShapeFactory.makeBox()](https://github.com/erossignon/node-occ/wiki/ShapeFactory-Box)** Creates a box
 - **[ShapeFactory.makeCylinder()](https://github.com/erossignon/node-occ/wiki/ShapeFactory-Cylinder)** Creates a cylinder
-- **ShapeFactory.makeCone()** Creates a cone
-- **ShapeFactory.makeSphere()** Creates a sphere
+- **[ShapeFactory.makeCone()](https://github.com/erossignon/node-occ/wiki/ShapeFactory-Cone)** Creates a cone
+- **[ShapeFactory.makeSphere()](https://github.com/erossignon/node-occ/wiki/ShapeFactory-Sphere)** Creates a sphere
 - **ShapeFactory.makePrism()** Creates a Prism
 
 ##Edition##
