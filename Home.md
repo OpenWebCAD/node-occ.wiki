@@ -11,19 +11,14 @@ Please select your favorite OS:
 </style>
 <table class="tg">
   <tr>
-    <th><a href="https://maxcdn.icons8.com/Color/PNG/96/Logos/raspberry_pi-96.png"><img src="https://maxcdn.icons8.com/Color/PNG/96/Logos/raspberry_pi-96.png" title="RapsberryPi" width="96"></a></th>
     <th><a href="https://github.com/erossignon/node-occ/wiki/Build-on-Mac"><img src="https://maxcdn.icons8.com/iOS7/PNG/100/Operating_Systems/mac_os_filled-100.png" title="MacOS" width="96"></a></th>
     <th class="tg-fefd"><a href="https://github.com/erossignon/node-occ/wiki/Build-on-Windows"><img src="https://maxcdn.icons8.com/Color/PNG/96/Operating_Systems/windows8_copyrighted-96.png" title="Windows10" width="96"></a></th>
-    <th class="tg-fefd"><a href=""><img src="https://maxcdn.icons8.com/Color/PNG/96/Operating_Systems/ubuntu-96.png" title="Ubuntu" width="96"></a>
-</th>
-    <th class="tg-fefd"><a href=""><img src="https://maxcdn.icons8.com/Color/PNG/96/Operating_Systems/android_os_copyrighted-96.png"" title="Android" width="96"></a>
+    <th class="tg-fefd"><a href="https://github.com/erossignon/node-occ/wiki/Build-on-Ubuntu"><img src="https://maxcdn.icons8.com/Color/PNG/96/Operating_Systems/ubuntu-96.png" title="Ubuntu" width="96"></a>
 </th>
   </tr>
   <tr>
-    <td class="tg-fefd"><a href="">Raspberry Pi</a></td>
-    <td class="tg-fefd"><a href="">Mac OS</a></td>
-    <td class="tg-fefd"><a href="">Windows</a></td>
-    <td class="tg-fefd"><a href="">Ubuntu</a></td>
-    <td class="tg-fefd"><a href="">Android</a></td>
+    <td class="tg-fefd"><a href="https://github.com/erossignon/node-occ/wiki/Build-on-Mac">Mac OS</a></td>
+    <td class="tg-fefd"><a href="https://github.com/erossignon/node-occ/wiki/Build-on-Windows">Windows</a></td>
+    <td class="tg-fefd"><a href="https://github.com/erossignon/node-occ/wiki/Build-on-Ubuntu">Ubuntu</a></td>
   </tr>
 </table>
