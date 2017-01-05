@@ -4,10 +4,10 @@ Here the steps to build on Windows:
 - Microsoft Visual Studio 2015 (Any edition is valid, even Community Edition): https://www.visualstudio.com/es/downloads/
 - Install Cmake: [www.cmake.org](https://cmake.org/files/v3.7/cmake-3.7.1-win64-x64.msi)
 **(the tutorial assumes that cmake is installed in c:\tools\cmake)**
-- Install NodeJS 32 bits (version 0.12) from [www.nodejs.org](http://nodejs.org/dist/v0.12.0/node-v0.12.0-x86.msi)
+- Install NodeJS 32 bits (version 6 or above) from [www.nodejs.org](http://nodejs.org/dist/v6.9.3/node-v6.9.3-x64.msi)
 
 ## Clone the repository and build OCE ##
-Start a CMD dos box with VisualStudio 32 bits environment set. [details](https://msdn.microsoft.com/en-us/library/ms229859(v=vs.110).aspx)
+Start a CMD dos box with VisualStudio 64 bits environment set. [details](https://msdn.microsoft.com/en-us/library/ms229859(v=vs.110).aspx)
 
 ````
 cd c:\
@@ -27,7 +27,7 @@ msbuild INSTALL.vcxproj /p:Configuration=Release /m
 ````     
     
 ## Compile node-occ ##
-In the VisualStudio 32bits CMD box, execute the following script:
+In the VisualStudio 64bits CMD box, execute the following script:
 
 ```
 mkdir c:\projects
