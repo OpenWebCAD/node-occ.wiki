@@ -3,12 +3,7 @@ Welcome to the node-occ wiki!
 ## How to build node-occ##
 Please select your favorite OS:
 
-<style type="text/css">
-.tg  {border-collapse:collapse;border-spacing:0; text-align: center;}
-.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
-.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
-.tg .tg-fefd{color:#000000;vertical-align:top;text-align: center;}
-</style>
+
 <table class="tg">
   <tr>
     <th><a href="https://github.com/erossignon/node-occ/wiki/Build-on-Mac"><img src="https://maxcdn.icons8.com/iOS7/PNG/100/Operating_Systems/mac_os_filled-100.png" title="MacOS" width="96"></a></th>
